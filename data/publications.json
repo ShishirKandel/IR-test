@@ -1,0 +1,164 @@
+{
+    "publications": [
+        {
+            "title": "Advances in Deep Learning for Natural Language Processing",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/advances-deep-learning",
+            "abstract": "This paper explores recent advances in deep learning techniques for natural language processing, including transformers, attention mechanisms, and pre-trained language models.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "John Smith",
+                    "profile_url": "https://pureportal.coventry.ac.uk/en/persons/john-smith"
+                },
+                {
+                    "name": "Jane Doe",
+                    "profile_url": "https://pureportal.coventry.ac.uk/en/persons/jane-doe"
+                }
+            ]
+        },
+        {
+            "title": "Machine Learning Approaches for Computer Vision",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/ml-computer-vision",
+            "abstract": "A comprehensive survey of machine learning methods applied to computer vision tasks including object detection, image segmentation, and visual recognition.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "Robert Johnson",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Emily Williams",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Cybersecurity in IoT: Challenges and Solutions",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/cybersecurity-iot",
+            "abstract": "This research addresses security vulnerabilities in Internet of Things devices and proposes novel solutions for securing IoT networks and data transmission.",
+            "published_date": "2023",
+            "authors": [
+                {
+                    "name": "Michael Brown",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Sarah Davis",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Data Mining Techniques for Healthcare Analytics",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/data-mining-healthcare",
+            "abstract": "Application of data mining and predictive analytics techniques to healthcare data for disease prediction, patient outcome analysis, and treatment optimization.",
+            "published_date": "2023",
+            "authors": [
+                {
+                    "name": "David Wilson",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Lisa Anderson",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Blockchain Technology for Supply Chain Management",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/blockchain-supply-chain",
+            "abstract": "Investigation of blockchain technology applications in supply chain management for improving transparency, traceability, and efficiency.",
+            "published_date": "2023",
+            "authors": [
+                {
+                    "name": "James Taylor",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Emma Thomas",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Quantum Computing: Algorithms and Applications",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/quantum-computing",
+            "abstract": "An overview of quantum computing algorithms including Shor's algorithm, Grover's algorithm, and their potential applications in cryptography and optimization.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "Christopher Martin",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Amanda Garcia",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Neural Networks for Time Series Prediction",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/neural-network-time-series",
+            "abstract": "Development and evaluation of recurrent neural networks and LSTM models for financial time series forecasting and predictive analytics.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "Daniel Rodriguez",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Jennifer Lee",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Cloud Computing Architecture for Big Data Processing",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/cloud-big-data",
+            "abstract": "Design and implementation of scalable cloud computing architectures for processing and analyzing large-scale datasets using distributed computing frameworks.",
+            "published_date": "2023",
+            "authors": [
+                {
+                    "name": "Andrew Clark",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Michelle Lewis",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Artificial Intelligence in Educational Technology",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/ai-edtech",
+            "abstract": "Exploring the integration of artificial intelligence in educational technology platforms for personalized learning, automated assessment, and adaptive tutoring.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "Kevin Walker",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Nicole Hall",
+                    "profile_url": ""
+                }
+            ]
+        },
+        {
+            "title": "Robotics and Autonomous Systems: A Review",
+            "link": "https://pureportal.coventry.ac.uk/en/publications/robotics-autonomous",
+            "abstract": "Comprehensive review of robotics and autonomous systems covering perception, planning, control, and applications in manufacturing, healthcare, and transportation.",
+            "published_date": "2024",
+            "authors": [
+                {
+                    "name": "Steven Young",
+                    "profile_url": ""
+                },
+                {
+                    "name": "Patricia Allen",
+                    "profile_url": ""
+                }
+            ]
+        }
+    ]
+}

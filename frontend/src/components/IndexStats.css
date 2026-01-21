@@ -1,0 +1,136 @@
+.stats-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.stats-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #202124;
+    margin-bottom: 2rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.stat-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1a73e8;
+    display: block;
+}
+
+.stat-label {
+    color: #5f6368;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.crawler-section {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.crawler-section h2 {
+    margin-bottom: 1rem;
+    color: #202124;
+}
+
+.crawler-info {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.crawler-detail {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.crawler-detail:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: #5f6368;
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.85rem;
+}
+
+.status-badge.running {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-badge.idle {
+    background: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: #5f6368;
+}
+
+.error-message {
+    background: #fce8e6;
+    color: #c5221f;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.retry-button,
+.refresh-button {
+    display: block;
+    margin: 0 auto;
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #1a73e8 0%, #4285f4 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.refresh-button:hover,
+.retry-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+}
